@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam - Products</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="manifest" href="/app.webmanifest">
+    <link rel="icon" href="/images/icon.png">
+    <!-- <script src="https://unpkg.com/@simplewebauthn/browser/dist/bundle/index.umd.min.js" defer></script> -->
+    <script src="/app.js" type="module" defer></script>
+    <base href="/">
+</head>
+<body>
+    <header>
+        <h1><img src="/images/logo.png" height="35" alt="Exam"></h1>
+        <nav>
+            <ul>
+                <li><a class="navlink" href="/">Dashboard</a></li>
+                <li><a class="navlink" href="/products">Products</a></li>
+                <li><a class="navlink" href="/account/">My Account</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main></main>
+
+    <dialog id="alert-modal">
+        <h3>Error</h3>
+        <p>There was en error loading the page</p>
+        <button onclick="app.closeError()">Ok</button>
+    </dialog>
+</body>
+</html>
